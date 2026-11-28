@@ -24,5 +24,5 @@ jobs:
           context: models/silly-embed
           platforms: linux/amd64,linux/arm64
           push: true
-          tags: ghcr.io/tobiaspk/silly-embed:0.1,ghcr.io/tobiaspk/silly-embed:latest
+          tags: ghcr.io/tobiaspk/silly-embed:0.2,ghcr.io/tobiaspk/silly-embed:latest
           labels: org.opencontainers.image.source=https://github.com/Tobiaspk/biorun-tests
